@@ -1,6 +1,6 @@
 # Source provenance — Universal Prompt Optimizer v5.21
 
-Checked: **2026-11-29** for GPT-6.1 Terra, GPT-6 Cyber, and Gemini 3.5 Flash-Lite; **2026-11-18** for GPT-6.2 Astra and Sol. Earlier dated checks below cover the other models listed there. Sources were inspected without model calls; recommendations are not a measured quality or performance claim.
+Checked: **2026-12-12** for GPT-6.3 Astra; **2026-11-29** for GPT-6.1 Terra, GPT-6 Cyber, and Gemini 3.5 Flash-Lite; **2026-11-18** for GPT-6.2 Astra and Sol. Earlier dated checks below cover the other models listed there. Sources were inspected without model calls; recommendations are not a measured quality or performance claim.
 
 Rule precedence inside profiles:
 
@@ -10,6 +10,12 @@ Rule precedence inside profiles:
 4. explicitly marked derived operational heuristic.
 
 A benchmark/default runtime parameter is not silently converted into a universal prompt rule.
+
+## December 2026 findings
+
+| Model | Evidence and prompt-shaping decision | Separate host/API concern |
+|---|---|---|
+| GPT-6.3 Astra | Official latest-model guide: begin with the existing prompt, remove broad instructions selectively, retain conventions/design/output the application relies on, allow evidence-based independent judgment, define verification and scoped alternatives for unattended blocked work, and make displayed progress useful. The profile condenses these source-backed recommendations; it is not a measured quality claim. | Reasoning effort and persistent reasoning, standard vs. unsupported Pro mode, Fast vs. unsupported Ultrafast tiers, Responses/Chat Completions capabilities, audio input, video tools, and hosted tool selection are API/runtime concerns. |
 
 ## November 2026 findings
 
@@ -32,6 +38,12 @@ The registry supports provider-qualified model leaves and documented spelling al
 - GPT-6.2 Responses API migration: https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra#migration-quickstart
 - GPT-6.2 prompt caching: https://developers.openai.com/api/docs/guides/prompt-caching#how-prefix-matching-works
 - GPT-6 family model/prompt guidance: https://developers.openai.com/api/docs/guides/latest-model
+- GPT-6.3 Astra prompting best practices: https://developers.openai.com/api/docs/guides/latest-model/gpt-6.3-astra#prompting-best-practices
+- GPT-6.3 Astra model and endpoint capabilities: https://developers.openai.com/api/docs/models/gpt-6.3-astra
+- Persistent reasoning: https://developers.openai.com/api/docs/guides/persistent-reasoning
+- Reasoning: https://developers.openai.com/api/docs/guides/reasoning
+- Audio understanding: https://developers.openai.com/api/docs/guides/audio-understanding
+- Video understanding: https://developers.openai.com/api/docs/guides/tools-video-understanding
 - GPT-6.1 Terra model: https://developers.openai.com/api/docs/models/gpt-6.1-terra
 - GPT-6 Cyber model and Daybreak access guidance: https://developers.openai.com/api/docs/models/gpt-6-cyber
 - GPT-6.1 Sol model: https://developers.openai.com/api/docs/models/gpt-6.1-sol

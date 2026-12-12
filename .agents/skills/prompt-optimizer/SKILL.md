@@ -37,6 +37,7 @@ Profiles:
 - GPT-6 Sol / `sol` -> `references/gpt-6-sol.md`
 - GPT-6.2 Astra -> `references/gpt-6.2-astra.md`
 - GPT-6.2 Sol -> `references/gpt-6.2-sol.md`
+- GPT-6.3 Astra -> `references/gpt-6.3-astra.md`
 - GPT-6.1 Sol -> `references/gpt-6.1-sol.md`
 - GPT-6.1 Terra -> `references/gpt-6.1-terra.md`
 - GPT-6 Cyber -> `references/gpt-6-cyber.md`

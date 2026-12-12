@@ -29,6 +29,7 @@ const routes = [
   ["claude-sonnet-5.5", "claude-sonnet-5.5", "Claude Sonnet 5.5"],
   ["claude-sonnet-5-5", "claude-sonnet-5.5", "Claude Sonnet 5.5"],
   ["gpt-6.2-astra", "gpt-6.2-astra", "GPT-6.2 Astra"],
+  ["gpt-6.3-astra", "gpt-6.3-astra", "GPT-6.3 Astra"],
   ["gpt-6.2-sol", "gpt-6.2-sol", "GPT-6.2 Sol"],
   ["gpt-6.1-sol", "gpt-6.1-sol", "GPT-6.1 Sol"],
   ["gpt-6.1-terra", "gpt-6.1-terra", "GPT-6.1 Terra"],
@@ -78,7 +79,7 @@ const unsupported = [
   "gpt-6-sol-extra", "gpt-6-sol-2026", "gpt-5.6-luna-extra", "solvent", "unknown-model",
   "claude-opus-5.50", "claude-opus-5-50", "claude-opus-5-2026", "claude-opus-5.5-extra",
   "claude-sonnet-5.50", "claude-sonnet-5-50", "claude-sonnet-5.5-extra", "gpt-6.1-sol-extra", "gpt-6.1-sol-2026",
-  "gpt-6.2-astra-extra", "gpt-6.2-astra-2026", "gpt-6.2-sol-extra", "gpt-6.2-sol-2026",
+  "gpt-6.2-astra-extra", "gpt-6.2-astra-2026", "gpt-6.3-astra-extra", "gpt-6.3-astra-2026", "gpt-6.2-sol-extra", "gpt-6.2-sol-2026",
   "gpt-6.1-terra-extra", "gpt-6.1-terra-2026", "gpt-6-cyber-extra", "gpt-6-cyber-2026",
   "deepseek-v4", "deepseek-v4.1", "deepseek-v4.10-flash", "deepseek-v4-flash-extra",
   "deepseek-v4.1-flash-1018", "deepseek-v4.1-flash-10170", "deepseek-v4.1-flashi", "deepseek-flashx",
@@ -119,6 +120,15 @@ test("OpenCode routes every supported generation to its own profile and injects 
     }
   }
   for (const model of unsupported) assert.equal(resolveModel("sol", model).profile, undefined, model)
+})
+test("GPT-6.3 Astra guidance is evidence-based and excludes API controls", () => {
+  const hint = PROFILE_HINTS["gpt-6.3-astra"]
+  assert.match(hint, /existing request/i)
+  assert.match(hint, /evidence/i)
+  assert.match(hint, /observable completion evidence/i)
+  assert.match(hint, /approval/i)
+  assert.doesNotMatch(hint, /\b(?:reasoning_effort|service_tier|temperature|top_p|persistent)\b/i)
+  assert.doesNotMatch(hint, /think step by step/i)
 })
 
 test("OpenCode applies qualified exact, leaf exact, and exact -latest precedence before suffix fallback", () => {

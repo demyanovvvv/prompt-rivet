@@ -21,7 +21,7 @@
 
 - **Адаптивная обработка:** PASS сохраняет точный запрос кратким, LIGHT
   добавляет недостающую границу, FULL формирует краткое описание сложной задачи.
-- **Точная маршрутизация:** 40 внутренних профилей для OpenAI, Claude, DeepSeek,
+- **Точная маршрутизация:** 41 внутренний профиль для OpenAI, Claude, DeepSeek,
   GLM, Gemini и других моделей. Неизвестные или неоднозначные ID используют
   выбранную политику `generic` или `skip` без угадывания варианта модели.
 - **AUTO / PREVIEW / OFF:** автоматическая адаптация, предварительный просмотр
@@ -58,7 +58,7 @@
 
 | Семейство | Профили |
 |---|---|
-| OpenAI | GPT-6.2 Astra (`gpt-6.2-astra`), GPT-6.2 Sol (`gpt-6.2-sol`), GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6 Cyber (`gpt-6-cyber`, доступ по разрешению), GPT-6 Sol, GPT-6 Luna, GPT-5.6 Terra, GPT-5.6 Sol, GPT-5.6 Luna |
+| OpenAI | GPT-6.3 Astra (`gpt-6.3-astra`), GPT-6.2 Astra (`gpt-6.2-astra`), GPT-6.2 Sol (`gpt-6.2-sol`), GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6 Cyber (`gpt-6-cyber`, доступ по разрешению), GPT-6 Sol, GPT-6 Luna, GPT-5.6 Terra, GPT-5.6 Sol, GPT-5.6 Luna |
 | Claude | Fable 5.2 (`claude-fable-5.2` / `claude-fable-5-2`), Fable 5.1, Fable 5, Opus 5.5, Opus 5, Opus 4.8, Sonnet 5.5, Sonnet 5 |
 | GLM | GLM-5.2, GLM-5.3, GLM-5.3-Flash, GLM-5.3-FlashX (`glm-5.3-flashx`, отдельно от Flash) |
 | DeepSeek | V4.1 Flash (включая `deepseek-v4.1-flash-1017`), V4 Flash, V4 Pro |
@@ -68,7 +68,7 @@
 Поддерживаемые aliases перечислены во внутреннем [реестре моделей](.agents/skills/prompt-optimizer/references/model-registry.json).
 Неоднозначный `deepseek-v4` не выбирает вариант автоматически. `deepseek-v4.1-flash-1017` — алиас snapshot в оптимизаторе, а официальный API обслуживает текущую версию через `deepseek-flash`. Исторические ID V4 Flash и V4 Pro сохраняют отдельные профили оптимизатора независимо от перенаправлений у провайдера.
 
-Все 40 профилей используют общий канонический реестр в десяти поддерживаемых адаптерах. GPT-6.2 Astra и Sol маршрутизируются только по точным ID `gpt-6.2-astra` и `gpt-6.2-sol`; старые алиасы `astra` и `sol` по-прежнему относятся к GPT-6. Для ID с префиксом провайдера используется точное имя модели, если host его предоставляет. Варианты GPT-6.2, GPT-6.1 Sol/Terra, GPT-6 Cyber, GPT-6, Gemini 3.5/3.8, Gemini 4, GLM FlashX/Flash, Kimi K3.1 Pro/K3 и Muse Wonder/Spark не подменяют друг друга. Оптимизатор выбирает рекомендации, но не переключает модель, не открывает доступ у провайдера и не меняет API-настройки. См. [источники и происхождение рекомендаций](SOURCES.md); thinking, sampling, caching и история tool calls описаны отдельно.
+Все 41 профиль используют общий канонический реестр в десяти поддерживаемых адаптерах. GPT-6.3 Astra, GPT-6.2 Astra и Sol маршрутизируются только по точным ID `gpt-6.3-astra`, `gpt-6.2-astra` и `gpt-6.2-sol`; старые алиасы `astra` и `sol` по-прежнему относятся к GPT-6. Для ID с префиксом провайдера используется точное имя модели, если host его предоставляет. Варианты GPT-6.3, GPT-6.2, GPT-6.1 Sol/Terra, GPT-6 Cyber, GPT-6, Gemini 3.5/3.8, Gemini 4, GLM FlashX/Flash, Kimi K3.1 Pro/K3 и Muse Wonder/Spark не подменяют друг друга. Оптимизатор выбирает рекомендации, но не переключает модель, не открывает доступ у провайдера и не меняет API-настройки. См. [источники и происхождение рекомендаций](SOURCES.md); thinking, sampling, caching и история tool calls описаны отдельно.
 
 ## Универсальные команды
 

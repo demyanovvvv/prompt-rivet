@@ -196,6 +196,7 @@ def exact_profile_for(model: str | None) -> str | None:
         "gpt-6.1-terra": "gpt-6.1-terra",
         "gpt-6.2-astra": "gpt-6.2-astra",
         "gpt-6.2-sol": "gpt-6.2-sol",
+        "gpt-6.3-astra": "gpt-6.3-astra",
         "gpt-6-cyber": "gpt-6-cyber",
         "gpt-5.6-terra": "terra",
         "terra": "terra",
@@ -373,6 +374,8 @@ elif profile in {"gemini-4-argon", "gemini-4-hydrogen", "gemini-4-carbon", "gemi
     )
 elif profile == "gpt-6.2-astra":
     base += "Resolved model profile: GPT-6.2 Astra. Keep briefs concise and direct; for code state relevant repository conventions and caller behavior. Continue authorized work when intent is clear; make long-task final answers self-contained. Add audience, tone or visual direction only when relevant. Keep API/runtime settings outside prompt text. "
+elif profile == "gpt-6.3-astra":
+    base += "Resolved model profile: GPT-6.3 Astra. Start with the existing request; state the outcome, decisive context, constraints, requested output and observable completion evidence. Reconsider suggestions that conflict with available evidence; when blocked, verify alternatives and stay in scope, asking before materially changing the result. Preserve approval boundaries, make progress updates purposeful when visible, and keep API/runtime controls outside prompt text. Never request hidden chain-of-thought or generic think-step-by-step scaffolding. "
 elif profile == "gpt-6.2-sol":
     base += "Resolved model profile: GPT-6.2 Sol. State outcome, relevant context, constraints and expected result; for code include relevant conventions and preserved behavior. Allow reversible assumptions and authorized follow-through; make long-task final answers self-contained. These are family starting points, not measured Sol-only tendencies; keep API/runtime settings outside prompt text. "
 elif profile == "gpt-6.1-sol":

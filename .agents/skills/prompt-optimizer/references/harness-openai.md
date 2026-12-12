@@ -1,6 +1,17 @@
-# OpenAI GPT-6.2 harness notes
+# OpenAI model harness notes
+
+## GPT-6.3 Astra
+- Standard reasoning mode is supported; Pro mode is not. Fast mode is supported; Ultrafast is not. For Responses, replace Ultrafast with Fast or omit the tier for the project default. For Agents API saved agents, update `model` with `service_tier: "fast"` or `"auto"`; for existing sessions, update `agent.model` with `agent.service_tier: "fast"` or `null` in the same request.
+- Responses and Chat Completions endpoints are supported. GPT-6.3 hosted tools are documented for Responses; endpoint, tool, audio-input, video-tool, and persistent-reasoning selection remains a host/API concern.
+- Keep model selection and all reasoning, service-tier, modality, and tool settings out of prompt-shaping guidance.
+
+Sources:
+https://developers.openai.com/api/docs/guides/latest-model#gpt-6.3-astra-migration-quickstart
+https://developers.openai.com/api/docs/models/gpt-6.3-astra
+
 
 ## GPT-6.2 Astra and Sol
+
 - GPT-6.2 rejects `reasoning.effort: "none"`; begin a new integration at `medium`, or `low` when migrating from `none` / `minimal`. This is an API starting point, not prompt text or a universal runtime setting.
 - Responses API tool calls require the Responses API. Chat Completions is supported, but tool calling is not.
 - Remove unsupported `temperature`, `top_p`, and the documented logprob controls for the selected endpoint.
@@ -12,7 +23,7 @@ Sources:
 https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra#migration-quickstart
 https://developers.openai.com/api/docs/guides/prompt-caching#how-prefix-matching-works
 
-# OpenAI GPT-5.6 / GPT-6 harness notes
+## GPT-5.6 / GPT-6 harness notes
 
 Runtime settings are not prompt text.
 

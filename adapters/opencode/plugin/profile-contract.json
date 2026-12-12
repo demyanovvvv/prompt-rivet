@@ -40,6 +40,12 @@
       ]
     },
     {
+      "id": "gpt-6.3-astra",
+      "aliases": [
+        "gpt-6.3-astra"
+      ]
+    },
+    {
       "id": "gpt-6-cyber",
       "aliases": [
         "gpt-6-cyber"

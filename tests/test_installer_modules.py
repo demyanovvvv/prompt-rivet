@@ -644,6 +644,8 @@ Do not edit persistent configuration and do not reveal hidden reasoning.
             ('google/gemini-4-argon', 'gemini-4-argon'),
             ('gemini-4-neon', 'gemini-4-neon'),
             ('google/gemini-4-neon', 'gemini-4-neon'),
+            ('gpt-6.3-astra', 'gpt-6.3-astra'),
+            ('vendor/GPT_6.3_ASTRA-latest', 'gpt-6.3-astra'),
         ):
             with self.subTest(model=model):
                 self.assertEqual(resolve(model), profile)
@@ -665,6 +667,7 @@ Do not edit persistent configuration and do not reveal hidden reasoning.
             'minimax-m3.1', 'minimax-m3', 'minimax-m3.10-flash',
             'muse', 'muse-spark', 'muse-wonder-1.1', 'muse-wonder-extra', 'muse-wonder-full', 'muse-wonderful',
             'deepseek-v4.1-flash-1018', 'deepseek-v4.1-flash-10170', 'deepseek-flashx',
+            'gpt-6.3-astra-extra', 'gpt-6.3-astra-2026',
         ):
             with self.subTest(model=model):
                 self.assertIsNone(resolve(model))
@@ -687,6 +690,7 @@ Do not edit persistent configuration and do not reveal hidden reasoning.
                 ('deepseek-v4.1-flash-1017', 'Resolved model profile: deepseek-v4.1-flash.'),
                 ('gemini-4-argon', 'Resolved model profile: Gemini 4 Argon.'),
                 ('gemini-4-neon', 'Resolved model profile: Gemini 4 Neon.'),
+                ('gpt-6.3-astra', 'Resolved model profile: GPT-6.3 Astra.'),
             ):
                 with self.subTest(model=model):
                     env = dict(os.environ, GEMINI_MODEL=model)
@@ -699,6 +703,14 @@ Do not edit persistent configuration and do not reveal hidden reasoning.
                     self.assertIn(expected, context)
                     self.assertNotIn('No exact installed model profile', context)
                     self.assertNotIn('model family or variant', context)
+                    if model == 'gpt-6.3-astra':
+                        self.assertIn('existing request', context)
+                        self.assertIn('observable completion evidence', context)
+                        self.assertIn('conflict with available evidence', context)
+                        self.assertIn('when blocked, verify alternatives and stay in scope', context)
+                        self.assertNotIn('reasoning_effort', context)
+                        self.assertNotIn('think step by step', context)
+
 
     def test_gemini_hook_never_promotes_unknown_variants_to_a_sibling_profile(self):
         import subprocess

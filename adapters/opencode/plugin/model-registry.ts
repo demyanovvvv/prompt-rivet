@@ -6,6 +6,7 @@ export type Profile =
   | "gpt-6.1-terra"
   | "gpt-6.2-astra"
   | "gpt-6.2-sol"
+  | "gpt-6.3-astra"
   | "gpt-6-cyber"
   | "terra"
   | "luna"
@@ -48,6 +49,7 @@ export const PROFILE_IDS = [
   "gpt-6.1-terra",
   "gpt-6.2-astra",
   "gpt-6.2-sol",
+  "gpt-6.3-astra",
   "gpt-6-cyber",
   "terra",
   "luna",
@@ -93,6 +95,7 @@ export const EXACT_MODEL_ALIASES: Record<string, Profile> = {
   "gpt-6.1-terra": "gpt-6.1-terra",
   "gpt-6.2-astra": "gpt-6.2-astra",
   "gpt-6.2-sol": "gpt-6.2-sol",
+  "gpt-6.3-astra": "gpt-6.3-astra",
   "gpt-6-cyber": "gpt-6-cyber",
   "gpt-5.6-terra": "terra",
   "terra": "terra",

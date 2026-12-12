@@ -407,10 +407,14 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual(resolve("vendor/GPT_6.1_SOL-latest"), "gpt-6.1-sol")
         self.assertEqual(resolve("gpt-6.2-astra"), "gpt-6.2-astra")
         self.assertEqual(resolve("vendor/GPT_6.2_ASTRA-latest"), "gpt-6.2-astra")
+        self.assertEqual(resolve("gpt-6.3-astra"), "gpt-6.3-astra")
+        self.assertEqual(resolve("vendor/GPT_6.3_ASTRA-latest"), "gpt-6.3-astra")
         self.assertEqual(resolve("openai/gpt-6.2-sol"), "gpt-6.2-sol")
         self.assertEqual(resolve("vendor/GPT_6.2_SOL-latest"), "gpt-6.2-sol")
         self.assertIsNone(resolve("gpt-6.2-astra-extra"))
         self.assertIsNone(resolve("gpt-6.2-sol-2026"))
+        self.assertIsNone(resolve("gpt-6.3-astra-extra"))
+        self.assertIsNone(resolve("gpt-6.3-astra-2026"))
         self.assertEqual(resolve("astra"), "astra")
         self.assertEqual(resolve("sol"), "sol")
         self.assertEqual(resolve("claude-sonnet-5-5"), "claude-sonnet-5.5")
@@ -422,6 +426,7 @@ class InstallerTests(unittest.TestCase):
         self.assertIsNone(resolve("gemini-4-argon-cyber-permissive"))
         self.assertIsNone(resolve("gemini-4.0-argon"))
         self.assertIsNone(resolve("gpt-6.1-sol-extra"))
+
 
     def test_global_install_uninstall_lifecycle(self):
         with tempfile.TemporaryDirectory() as raw:

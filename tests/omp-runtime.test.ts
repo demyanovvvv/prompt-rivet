@@ -9,6 +9,7 @@ import type { RuntimeCommand, RuntimeContext, RuntimeStartEvent, RuntimeTool } f
 
 // Exact IDs and registry aliases must inject the same canonical guidance.
 const profileLabels = [
+  ["gpt-6.3-astra", "GPT-6.3 Astra"],
   ["gemini-4-hydrogen", "Gemini 4 Hydrogen"],
   ["google/gemini-4-hydrogen", "Gemini 4 Hydrogen"],
   ["gemini-4-carbon", "Gemini 4 Carbon"],
@@ -256,6 +257,7 @@ test("OMP injects canonical guidance for exact model IDs and aliases", async t =
     assert.ok(result, id)
     assert.match(result.systemPrompt, /^HOST POLICY\n\n/, id)
     assert.ok(result.systemPrompt.includes(`${label}:`), `${id} must inject ${label} guidance`)
+    if (id === "gpt-6.3-astra") assert.match(result.systemPrompt, /GPT-6\.3 Astra: start with the existing request/)
     assert.match(result.systemPrompt, /Preserve intent, exact literals, hard constraints/)
   }
 })

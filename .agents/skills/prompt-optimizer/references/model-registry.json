@@ -54,6 +54,14 @@
       "provenance": "official-model+official-family-prompt-guide"
     },
     {
+      "id": "gpt-6.3-astra",
+      "aliases": [
+        "gpt-6.3-astra"
+      ],
+      "file": "gpt-6.3-astra.md",
+      "provenance": "official-model+official-prompt-guide"
+    },
+    {
       "id": "gpt-6-cyber",
       "aliases": [
         "gpt-6-cyber"

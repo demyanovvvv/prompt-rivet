@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Added exact GPT-6.3 Astra routing and source-backed prompt guidance; documented API/runtime migration separately from prompt text.
 
 ## 5.21 — 2026-12-11
 Release summary: v5.21 adds first-class OMP plugin-manager distribution, aligns native OMP and Pi runtime behavior, and strengthens evaluation integrity, adapter conformance, and release documentation.

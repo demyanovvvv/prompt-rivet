@@ -1,11 +1,11 @@
 import unittest
 import json
-import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import pycache_guard  # noqa: F401  (prevents child __pycache__ writes)
 
+from evals.cases_loader import digest_cases
 from evals.run import run
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,7 +37,7 @@ class EvaluationFixtureTests(unittest.TestCase):
         self.assertEqual(result["mode"], "deterministic")
         self.assertEqual(result["providerCalls"], 0)
         self.assertFalse(result["strictCoverage"])
-        expected_digest = hashlib.sha256((ROOT / "evals" / "cases.jsonl").read_bytes()).hexdigest()
+        expected_digest = digest_cases((ROOT / "evals" / "cases.jsonl").read_bytes())
         self.assertEqual(result["input"]["sha256"], expected_digest)
         self.assertEqual(result["input"]["format"], "jsonl")
         coverage = result["coverage"]

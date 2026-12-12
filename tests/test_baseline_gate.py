@@ -5,6 +5,8 @@ import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import pycache_guard  # noqa: F401  (prevents child __pycache__ writes)
+
 from evals.baseline import (
     baseline_fingerprint,
     summarize_matrix,

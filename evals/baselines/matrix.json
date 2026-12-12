@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "matrix-baseline",
-  "fingerprint": "6fa7724a9361bed3d6c0c9cbae63e32d043f3015cd383f4e84ae090e87e09f74",
+  "fingerprint": "76c730c6164225b885929f4da797f19b5a36990e6f29d5d57fc0283ecdd14d50",
   "modes": [
     "OFF",
     "AUTO",
@@ -9,7 +9,7 @@
   ],
   "input": {
     "format": "jsonl",
-    "sha256": "5efda70781d5144aed715e2598124b6dfe228159253eaad61bde50d792b0138a"
+    "sha256": "4b1d3f57b9a23a35c3f37b206c41a050247e4ce222f9c382e4e38137c2ffde7c"
   },
   "providerCalls": 240,
   "failures": 0,

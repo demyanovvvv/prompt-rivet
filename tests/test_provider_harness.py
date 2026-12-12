@@ -1,6 +1,5 @@
 import unittest
 import sys
-import hashlib
 import json
 import subprocess
 import time
@@ -9,6 +8,7 @@ from pathlib import Path
 
 import pycache_guard  # noqa: F401  (prevents child __pycache__ writes)
 
+from evals.cases_loader import digest_cases
 from evals.provider import cli_provider, run_provider_cases, run_provider_matrix
 from evals.quality import compare_reports, score_exact_match, score_response
 
@@ -384,7 +384,7 @@ class ProviderHarnessTests(unittest.TestCase):
                 provider=lambda payload: {"ok": True},
                 input_path=path,
             )
-            expected_digest = hashlib.sha256(path.read_bytes()).hexdigest()
+            expected_digest = digest_cases(path.read_bytes())
 
         self.assertEqual(report["input"]["format"], "jsonl")
         self.assertEqual(report["input"]["sha256"], expected_digest)
@@ -445,7 +445,7 @@ class ProviderHarnessTests(unittest.TestCase):
             output = root / "report.json"
             content = '{"id":"one"\n'
             cases.write_text(content, encoding="utf-8")
-            expected_digest = hashlib.sha256(cases.read_bytes()).hexdigest()
+            expected_digest = digest_cases(cases.read_bytes())
             completed = subprocess.run(
                 [
                     sys.executable,

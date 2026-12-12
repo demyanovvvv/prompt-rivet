@@ -9,8 +9,8 @@ from typing import Any
 
 
 def digest_cases(raw: bytes) -> str:
-    """Hash JSONL bytes exactly as stored in the fixture repository."""
-    return hashlib.sha256(raw).hexdigest()
+    """Hash JSONL content normalized to LF so checkout line endings do not count as fixture drift."""
+    return hashlib.sha256(raw.replace(b"\r\n", b"\n")).hexdigest()
 
 
 def load_cases(path: Path) -> list[dict[str, Any]]:

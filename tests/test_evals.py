@@ -171,7 +171,7 @@ class EvaluationFixtureTests(unittest.TestCase):
         self.assertIn("npm run verify:bash", workflow)
         self.assertIn("ubuntu-latest", workflow)
         self.assertIn("windows-latest", workflow)
-        self.assertIn("timeout-minutes: 10", workflow)
+        self.assertIn("timeout-minutes: 15", workflow)
         self.assertIn("workflow_dispatch:", workflow)
         self.assertFalse((ROOT / ".github" / "workflows" / "verify.yml").exists())
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

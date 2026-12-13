@@ -15,7 +15,8 @@ permissions:
 jobs:
   verify:
     name: Verify
-    timeout-minutes: 10
+    # windows-latest runs the full self-check in 9-10.5 min depending on runner load
+    timeout-minutes: 15
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     strategy:

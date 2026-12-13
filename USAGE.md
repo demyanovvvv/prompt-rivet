@@ -7,6 +7,10 @@ for the resolved model while preserving intent, constraints, required checks,
 requested output, and approval boundaries without a separate optimizer LLM call.
 The result remains subject to the host's permissions and approval behavior.
 
+v5.22 adds exact GPT-6.3 Astra guidance to the 41-profile registry. The optimizer
+uses `gpt-6.3-astra` when the host exposes that model ID; it does not switch models
+or change agent runtime or API settings.
+
 ## 1. Install and start
 
 Download the current [release](https://github.com/demyanovvvv/universal-prompt-optimizer/releases/latest)

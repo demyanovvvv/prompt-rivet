@@ -1,4 +1,4 @@
-# Universal Prompt Optimizer v5.21
+# Universal Prompt Optimizer v5.22
 
 **Language:** English · [Русский README](README.ru.md)
 
@@ -14,6 +14,8 @@ optimizer works in the active agent turn, without a separate optimizer LLM call.
 
 It is local by design: no hidden network calls, no telemetry, and no raw prompt
 persistence as metrics. Host permissions and user constraints remain authoritative.
+
+**New in v5.22:** exact routing for `gpt-6.3-astra` and prompt guidance based on OpenAI’s developer documentation. The optimizer does not switch models or change reasoning or other API settings. See the [changelog](CHANGELOG.md#522--2026-12-13).
 
 ## Core capabilities
 

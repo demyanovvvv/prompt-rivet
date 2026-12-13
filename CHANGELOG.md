@@ -1,7 +1,13 @@
 # Changelog
 
-## Unreleased
-- Added exact GPT-6.3 Astra routing and source-backed prompt guidance; documented API/runtime migration separately from prompt text.
+## 5.22 — 2026-12-13
+Release summary: v5.22 adds exact GPT-6.3 Astra routing and improves cross-platform release checks.
+
+- Added an exact `gpt-6.3-astra` profile with prompt guidance based on OpenAI’s developer documentation. API and runtime migration guidance remains separate from prompt text.
+- Normalized line endings when hashing evaluation fixtures so LF and CRLF checkouts match the same baseline.
+- Increased the CI Verify job timeout to 15 minutes to accommodate Windows runners.
+
+Release: [v5.22.0](https://github.com/demyanovvvv/universal-prompt-optimizer/releases/tag/v5.22.0).
 
 ## 5.21 — 2026-12-11
 Release summary: v5.21 adds first-class OMP plugin-manager distribution, aligns native OMP and Pi runtime behavior, and strengthens evaluation integrity, adapter conformance, and release documentation.

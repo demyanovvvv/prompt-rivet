@@ -4,10 +4,10 @@ description: Adapt a user's task to the active model only when useful, preservin
 compatibility: Agent Skills compatible coding agents; native routing in OpenCode/Pi and rules or hook adapters elsewhere.
 metadata:
   author: developer-guidance-based
-  version: "5.22"
+  version: "1.0"
 ---
 
-# Universal Prompt Optimizer v5.22
+# Prompt Rivet v1.0
 
 Preserve the user's task while applying only model guidance that materially improves execution. A short, clear request should stay short.
 

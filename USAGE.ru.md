@@ -1,4 +1,4 @@
-# Использование Universal Prompt Optimizer
+# Использование Prompt Rivet
 
 **Язык:** Русский · [English](USAGE.md)
 
@@ -7,14 +7,13 @@
 обязательные проверки, требуемый результат и границы подтверждения. Отдельный
 вызов LLM для переписывания запроса не выполняется; итог зависит от разрешений host.
 
-В версии 5.22 добавлен точный профиль GPT-6.3 Astra. Всего поддерживается
-41 профиль; точные ID и алиасы перечислены в каноническом реестре. Оптимизатор
-применяет рекомендации для `gpt-6.3-astra`, если агент передаёт этот ID, но не
-переключает модель и не меняет настройки агента или API.
+В v1.0 доступен 41 профиль, в том числе GPT-6.3 Astra. Prompt Rivet применяет
+рекомендации для `gpt-6.3-astra`, если агент передаёт этот ID, но не переключает
+модель и не меняет настройки агента или API.
 
 ## 1. Установка и запуск
 
-Скачайте текущий [релиз](https://github.com/demyanovvvv/universal-prompt-optimizer/releases/latest)
+Скачайте текущий [релиз](https://github.com/demyanovvvv/prompt-rivet/releases/latest)
 и распакуйте его. Выполняйте команды из папки релиза. Установщику для нескольких агентов нужен Python 3.10+.
 
 ```bash
@@ -30,8 +29,9 @@
 
 Для установки пользовательского плагина OMP выполните из папки релиза
 `omp plugin link ./adapters/omp` и перезапустите OMP.
-Проверьте регистрацию командой `omp plugin list`. Проектные local links OMP
-не поддерживает; для установки в проект используйте standalone extension:
+Проверьте, что `omp plugin list` показывает `prompt-rivet`. Если старый пакет уже
+подключён, [сначала удалите его регистрацию](adapters/omp/README.md#upgrading-from-universal-prompt-optimizer).
+Для установки только в проект используйте standalone extension:
 
 ```bash
 python install.py --agents omp --auto --scope project --project /path/to/project --yes

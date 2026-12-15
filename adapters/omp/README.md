@@ -1,4 +1,4 @@
-# Oh My Pi plugin
+# Prompt Rivet for Oh My Pi
 
 Run from the extracted release folder or repository root. `omp plugin link` is user-wide; OMP does not support project-scoped local links.
 
@@ -7,11 +7,17 @@ omp plugin link ./adapters/omp
 omp plugin list
 ```
 
-The command creates a user-wide link and lists it as `universal-prompt-optimizer`. Keep the release folder in place. To point the plugin at a new release, run the link command from that release folder; restart OMP after linking. Linking replaces an existing registration with the same package name. To remove the registration, run `omp plugin uninstall universal-prompt-optimizer`.
+The command creates a user-wide link and lists it as `prompt-rivet`. Keep the release folder in place. To update, run the link command from the new release folder and restart OMP. To remove the registration, run `omp plugin uninstall prompt-rivet`.
 
 `install.py --agents omp --auto --scope project` deploys a standalone extension under `.omp/extensions/prompt-optimizer/`. Use `--scope global` to deploy it under `~/.omp/agent/extensions/prompt-optimizer/`. OMP discovers these extensions directly.
 
 Before linking the user-wide plugin, back up and move any existing standalone copies outside OMP's extension search paths. Check `~/.omp/agent/extensions/prompt-optimizer/` and `.omp/extensions/prompt-optimizer/` in each project where you installed the extension. A project with both copies can load the optimizer twice. Keep your existing `.prompt-optimizer.json` and `~/.config/prompt-optimizer/config.json` settings.
+
+## Upgrading from Universal Prompt Optimizer
+
+If `omp plugin list` shows `universal-prompt-optimizer`, run `omp plugin uninstall universal-prompt-optimizer` before linking Prompt Rivet. OMP sees the new package name as a separate registration; leaving both linked can load the extension twice. Keep your configuration files and use only one installation method per session.
+
+## Behavior
 
 The extension appends model-aware shaping instructions to the existing system prompt. It never replaces the user's task, changes thinking/runtime settings, or grants tool approvals. AUTO executes with shaping; OFF adds no shaping. `/prompt-optimizer auto|preview|off|status` changes only process-local session behavior. Configuration is read from `~/.config/prompt-optimizer/config.json` and the project `.prompt-optimizer.json`; malformed configuration fails closed to OFF even when a session override exists. Unsupported models default to skip; explicit `unsupportedModel: "generic"` enables neutral shaping. Provider names do not select model profiles.
 Quality gates shape prompts, not permissions: PASS preserves a precise request unchanged and otherwise uses only lean normalization; LIGHT adds only a missing high-value element; FULL is reserved for genuinely complex work and uses relevant context only. Adaptive selects among them from the task. The Pi runtime is canonical; OMP's self-contained runtime is generated from that source.

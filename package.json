@@ -1,8 +1,9 @@
 {
-  "name": "universal-prompt-optimizer",
+  "name": "prompt-rivet",
   "private": true,
-  "version": "5.22.0",
-  "description": "Local, model-aware prompt shaping for coding agents. Routes exact model guidance, preserves intent, constraints, approval boundaries, and required checks, without a separate optimizer LLM call.",
+  "version": "1.0.0",
+  "description": "Local, model-aware prompt shaping for coding agents. Preserve intent, constraints, required checks, and approval boundaries without a separate optimizer LLM call.",
+  "repository": "https://github.com/demyanovvvv/prompt-rivet",
   "engines": {
     "node": ">=20"
   },

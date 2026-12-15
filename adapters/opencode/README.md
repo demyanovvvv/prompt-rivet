@@ -1,4 +1,4 @@
-# OpenCode adapter — v5.22
+# OpenCode adapter — Prompt Rivet v1.0
 
 Start with [Usage](../../USAGE.md) or [Руководство пользователя](../../USAGE.ru.md)
 for installation, first tasks, settings, updates, and troubleshooting.

@@ -451,7 +451,7 @@ def installed_file_map(root: Path, scope: str) -> dict[str, tuple[Path, Path]]:
 
 def doctor(root: Path, scope: str) -> int:
     """Print a read-only installation diagnostic; return non-zero on errors."""
-    print(f'Universal Prompt Optimizer v{VERSION} doctor')
+    print(f'Prompt Rivet v{VERSION} doctor')
     print(f'scope: {scope}')
     print(f'root: {root}')
     errors = []
@@ -948,7 +948,7 @@ def main():
         if hasattr(stream, 'reconfigure'):
             stream.reconfigure(encoding='utf-8')
     ap=argparse.ArgumentParser(
-        description=f'Install Universal Prompt Optimizer v{VERSION}',
+        description=f'Install Prompt Rivet v{VERSION}',
         epilog='To update, rerun this installer from the new release folder in the same scope and target. '
                'A global install without --agents keeps the previously installed adapters and adds every locally '
                'detected agent; project installs keep the saved selection. Saved settings and automatic integration '
@@ -984,7 +984,7 @@ def main():
             fail(L(f'--list-agents is read-only; remove {", ".join(extra)}',
                    f'--list-agents только читает состояние; уберите {", ".join(extra)}'))
         project = Path(args.project).expanduser().resolve() if args.scope != 'global' else None
-        print(f'Universal Prompt Optimizer v{VERSION} - {L("agent detection", "обнаружение агентов")}')
+        print(f'Prompt Rivet v{VERSION} - {L("agent detection", "обнаружение агентов")}')
         print_agent_status(detect_agents(Path.home(), project=project))
         return
     if args.doctor and args.uninstall:
@@ -1051,7 +1051,7 @@ def main():
                 results=install_project(root,selected,args.auto,behavior,scope,args.unsupported_model,quality_gate,backup,args.dry_run,args.python_bin)
             else:
                 results=install_global(root,selected,args.auto,behavior,scope,args.unsupported_model,quality_gate,backup,args.dry_run,args.python_bin)
-    print(f'Universal Prompt Optimizer v{VERSION}')
+    print(f'Prompt Rivet v{VERSION}')
     if UI_LANG == 'ru':
         print(f'область установки: {"проект" if args.scope == "project" else "глобально"}')
         print(f'агенты: {", ".join(sorted(selected))}')

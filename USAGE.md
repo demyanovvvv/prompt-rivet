@@ -1,4 +1,4 @@
-# Using Universal Prompt Optimizer
+# Using Prompt Rivet
 
 **Language:** English · [Русский](USAGE.ru.md)
 
@@ -7,13 +7,13 @@ for the resolved model while preserving intent, constraints, required checks,
 requested output, and approval boundaries without a separate optimizer LLM call.
 The result remains subject to the host's permissions and approval behavior.
 
-v5.22 adds exact GPT-6.3 Astra guidance to the 41-profile registry. The optimizer
+The registry in v1.0 includes 41 profiles, including GPT-6.3 Astra. Prompt Rivet
 uses `gpt-6.3-astra` when the host exposes that model ID; it does not switch models
 or change agent runtime or API settings.
 
 ## 1. Install and start
 
-Download the current [release](https://github.com/demyanovvvv/universal-prompt-optimizer/releases/latest)
+Download the current [release](https://github.com/demyanovvvv/prompt-rivet/releases/latest)
 and extract it. Run commands from that release folder. The multi-agent installer requires Python 3.10+.
 
 ```bash
@@ -29,8 +29,9 @@ project; global scope affects the current user. Restart your agent after install
 
 To register OMP's user-wide plugin, run
 `omp plugin link ./adapters/omp` from the release
-folder and restart OMP. Verify with `omp plugin list`. OMP does not support
-project-scoped local links; use the standalone extension installer for a
+folder and restart OMP. Verify that `omp plugin list` shows `prompt-rivet`.
+If you already use the old package, [unlink it first](adapters/omp/README.md#upgrading-from-universal-prompt-optimizer).
+OMP does not support project-scoped local links; use the standalone extension installer for a
 project-only deployment:
 
 ```bash

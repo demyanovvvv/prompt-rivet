@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://github.com/demyanovvvv/universal-prompt-optimizer/prompt-optimizer.schema.json",
-  "title": "Universal Prompt Optimizer configuration",
+  "title": "Prompt Rivet configuration",
   "type": "object",
   "properties": {
     "schemaVersion": {

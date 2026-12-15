@@ -1,12 +1,11 @@
-# Universal Prompt Optimizer v5.22
+# Prompt Rivet
 
 **Language:** English · [Русский README](README.ru.md)
 
-**Quick links:** [Usage guide](USAGE.md) · [Installation](#installation) · [Commands](#universal-commands) · [OpenCode settings](#opencode-tui-controls) · [Compatibility](COMPATIBILITY.md) · [Configuration guide](DECISION-GUIDE.md) · [Changelog](CHANGELOG.md)
+**Quick links:** [Download v1.0.0](https://github.com/demyanovvvv/prompt-rivet/releases/tag/v1.0.0) · [Usage guide](USAGE.md) · [Installation](#installation) · [Commands](#universal-commands) · [Compatibility](COMPATIBILITY.md) · [Configuration guide](DECISION-GUIDE.md) · [Changelog](CHANGELOG.md)
 
-Local, model-aware prompt shaping for coding agents. The active adapter selects
-concise guidance for the resolved model while preserving user intent, constraints,
-required checks, requested output, and approval boundaries.
+Prompt Rivet adapts coding-agent requests to the active model without changing
+your intent, constraints, requested output, required checks, or approval boundaries.
 
 Write a natural request. Clear requests stay unchanged or lean; complex tasks
 receive only the task-relevant structure needed for reliable execution. The
@@ -15,7 +14,7 @@ optimizer works in the active agent turn, without a separate optimizer LLM call.
 It is local by design: no hidden network calls, no telemetry, and no raw prompt
 persistence as metrics. Host permissions and user constraints remain authoritative.
 
-**New in v5.22:** exact routing for `gpt-6.3-astra` and prompt guidance based on OpenAI’s developer documentation. The optimizer does not switch models or change reasoning or other API settings. See the [changelog](CHANGELOG.md#522--2026-12-13).
+**v1.0.0** is the first release under the Prompt Rivet name, continuing [Universal Prompt Optimizer](https://github.com/demyanovvvv/universal-prompt-optimizer). Existing commands and configuration files stay the same. See the [changelog](CHANGELOG.md#10--2026-12-15).
 
 ## Core capabilities
 
@@ -66,7 +65,7 @@ chmod +x install.sh verify.sh
 ./verify.sh --ru      # optional package self-check
 ```
 
-For OMP's user-wide plugin, run `omp plugin link ./adapters/omp` from the release folder and restart OMP. Verify with `omp plugin list`. It appears as `universal-prompt-optimizer`. The [OMP guide](adapters/omp/README.md) covers project-only installation and migration from the standalone extension.
+For the user-wide OMP plugin, run `omp plugin link ./adapters/omp` from the release folder, then restart OMP. Verify that `omp plugin list` shows `prompt-rivet`. If the old `universal-prompt-optimizer` plugin is linked, [remove the old registration first](adapters/omp/README.md#upgrading-from-universal-prompt-optimizer) to avoid loading the optimizer twice.
 
 ### First task
 
@@ -204,6 +203,8 @@ execute in the SAME model turn
 No second “prompt rewriting model” call is required.
 
 ## Installation
+
+[Download the latest release](https://github.com/demyanovvvv/prompt-rivet/releases/latest) and extract it before running the commands below.
 
 ### Commands at a glance
 

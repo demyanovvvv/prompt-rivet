@@ -474,10 +474,10 @@ Do not edit persistent configuration and do not reveal hidden reasoning.
             execute_plan(plan, source_root=ROOT)
             document = claude_doc.read_text(encoding="utf-8")
             self.assertTrue(document.startswith("User notes"))
-            self.assertIn(f"## Prompt Optimizer v{PACKAGE_VERSION}", document)
+            self.assertIn(f"## Prompt Rivet v{PACKAGE_VERSION}", document)
             self.assertIn("canonical `.agents/skills/prompt-optimizer/SKILL.md`", document)
             agents = (root / "AGENTS.md").read_text(encoding="utf-8")
-            self.assertIn(f"## Prompt Optimizer v{PACKAGE_VERSION} preflight", agents)
+            self.assertIn(f"## Prompt Rivet v{PACKAGE_VERSION} preflight", agents)
             self.assertTrue((root / ".github/copilot-instructions.md").is_file())
             self.assertTrue((root / ".windsurf/rules/prompt-optimizer.md").is_file())
 

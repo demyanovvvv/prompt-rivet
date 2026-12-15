@@ -9,7 +9,7 @@ labels: bug
 
 - OS:
 - Shell:
-- Universal Prompt Optimizer version:
+- Prompt Rivet version:
 - Agent and version:
 - Model ID:
 - Adapter:

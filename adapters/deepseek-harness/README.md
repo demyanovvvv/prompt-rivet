@@ -16,7 +16,7 @@ python install.py --scope global --agents deepseek-harness --auto --yes
 
 Global installation without `--agents` also selects a detected Harness automatically.
 Windows PowerShell: use `py -3` instead of `python`; `dsh` and `deepseek` are installer aliases.
-Open Desktop's **Plugins** page after installation. The native bundle exposes its icon,
+Open Desktop's **Plugins** page after installation and look for **Prompt Rivet**. The native bundle exposes its icon,
 title and description through Harness metadata: Russian for a Russian interface,
 English for an English interface, with English fallback for other locales. No separate
 language setting or locale-detection heuristic is installed.

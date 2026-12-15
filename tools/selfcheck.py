@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Shared portable self-checks for Universal Prompt Optimizer.
+"""Shared portable self-checks for Prompt Rivet.
 
 This module is the single source of truth for the cross-platform verification
 steps used by both ``verify.mjs`` (Node launcher) and ``verify.sh`` (Bash
@@ -404,7 +404,7 @@ ALL_CHECKS = {
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Universal Prompt Optimizer shared self-check")
+    parser = argparse.ArgumentParser(description="Prompt Rivet shared self-check")
     parser.add_argument("check", nargs="?", default="all", choices=[*ALL_CHECKS, "all"])
     args = parser.parse_args(argv)
     names = list(ALL_CHECKS) if args.check == "all" else [args.check]

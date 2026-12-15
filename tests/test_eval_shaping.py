@@ -568,7 +568,7 @@ class CompiledOmpShapingTests(unittest.TestCase):
             shaped["optimizerAddedBytes"],
             len(shaped["systemPrompt"].encode("utf-8")) - len(baseline.encode("utf-8")),
         )
-        self.assertIn("Prompt Optimizer", shaped["systemPromptSections"][-1])
+        self.assertIn("Prompt Rivet", shaped["systemPromptSections"][-1])
 
     def test_production_off_leaves_system_sections_untouched(self):
         sections = ["HOST POLICY"]

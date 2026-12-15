@@ -1,4 +1,4 @@
-// Universal Prompt Optimizer v5.22 - DeepSeek Harness (Cordis) runtime adapter.
+// Prompt Rivet v1.0 - DeepSeek Harness (Cordis) runtime adapter.
 //
 // Registers one native system-prompt section. On each assembly it reads the shared
 // prompt-optimizer configuration, resolves the active model route from the assembly's
@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url"
 export const name = "universal-prompt-optimizer"
 export const inject = ["systemPrompt", "agents", "workingDirectory"]
 
-const VERSION = "5.22"
+const VERSION = "1.0"
 const SECTION_NAME = "universal-prompt-optimizer"
 const SECTION_ORDER = 10300
 
@@ -42,7 +42,7 @@ const PROFILE_ROOT = join(SKILL_ROOT, "references")
 // Shared optimization invariants plus the explicit quality-gate mode. Deliberately
 // model-neutral: model guidance arrives only as the selected canonical profile text.
 const SHARED_INVARIANTS =
-  "Prompt Optimizer v" + VERSION + ": model-aware preflight for this request.\n"
+  "Prompt Rivet v" + VERSION + ": model-aware preflight for this request.\n"
   + "Preserve the user's intent, exact literals, hard constraints, project rules, requested output, required verification and approval boundaries; do not invent requirements. "
   + "Resolve shorthand from relevant context. Keep the brief as lean as the task and model permit.\n"
   + "Native Reasoning First: never request hidden chain-of-thought and never add generic 'think step by step', 'think harder' or 'show reasoning' scaffolding. "

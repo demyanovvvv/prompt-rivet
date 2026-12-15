@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Portable self-check for Universal Prompt Optimizer.
+ * Portable self-check for Prompt Rivet.
  *
  * This is a thin Node launcher. All cross-platform checks live in a single
  * source of truth, `tools/selfcheck.py`, which is also used by `verify.sh`.
@@ -63,7 +63,7 @@ function runTsc(tsc, args) {
 }
 
 const VERSION = run(process.execPath, ["-e", "process.stdout.write(require('fs').readFileSync('VERSION','utf8').trim())"]).stdout;
-console.log(`Universal Prompt Optimizer v${VERSION} — self-check (portable)`);
+console.log(`Prompt Rivet v${VERSION} — self-check (portable)`);
 
 const PYTHON = checkPython();
 if (!PYTHON) {

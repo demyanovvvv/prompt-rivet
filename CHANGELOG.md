@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0 — 2026-12-15
+
+First release as **Prompt Rivet**, based on Universal Prompt Optimizer v5.22. The new repository starts at v1.0.0; the historical releases remain in the old repository.
+
+- Renamed the OMP plugin to `prompt-rivet` and updated the English and Russian descriptions in DeepSeek Harness.
+- Updated the English and Russian installation and upgrade instructions. Commands, configuration paths, and the DeepSeek Harness dependency ID are unchanged.
+- Retained the adaptive PASS/LIGHT/FULL gates, exact model routing, and host-specific AUTO/PREVIEW/OFF behavior.
+
+[Release v1.0.0](https://github.com/demyanovvvv/prompt-rivet/releases/tag/v1.0.0) · [OMP migration](adapters/omp/README.md#upgrading-from-universal-prompt-optimizer)
+
 ## 5.22 — 2026-12-13
 Release summary: v5.22 adds exact GPT-6.3 Astra routing and improves cross-platform release checks.
 

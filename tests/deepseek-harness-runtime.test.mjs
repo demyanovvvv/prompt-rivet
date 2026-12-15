@@ -79,15 +79,15 @@ test('Harness resolves guidance from the canonical skill carried inside the inst
     assert.ok(h.text({ model: profile.id, provider: 'irrelevant' }).includes(heading), profile.id)
   }
   const version = readFileSync(join(packageRoot, 'VERSION'), 'utf8').trim()
-  assert.ok(h.text().includes(`Prompt Optimizer v${version}`))
+  assert.ok(h.text().includes(`Prompt Rivet v${version}`))
 })
 
 test('Bundle package exposes localized display metadata and its manifest icon', async t => {
   const h = await harness(t, {}, { bundle: true })
   const manifest = { root: h.installRoot, manifestPath: join(packageRoot, 'adapters/deepseek-harness/plugin/package.json') }
   for (const [language, title, description] of [
-    ['en', 'Prompt Optimizer', 'Local, model-aware prompt shaping for coding agents'],
-    ['ru', 'Оптимизатор промптов', 'Локальная адаптация запросов coding-агентов по точной модели'],
+    ['en', 'Prompt Rivet', 'Local, model-aware prompt shaping for coding agents'],
+    ['ru', 'Prompt Rivet', 'Локально адаптирует запросы к агентам разработки'],
   ]) {
     const meta = bundleMeta(manifest, language)
     assert.equal(meta.title, title)

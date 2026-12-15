@@ -110,8 +110,8 @@ def check() -> list[str]:
     release_package = json.loads((ROOT / "package.json").read_text(encoding="utf-8"))
     omp = package.get("omp")
     entries = omp.get("extensions") if isinstance(omp, dict) else None
-    if package.get("name") != "universal-prompt-optimizer":
-        errors.append("OMP package name must remain universal-prompt-optimizer")
+    if package.get("name") != release_package.get("name"):
+        errors.append("OMP package name must match the release package name")
     if package.get("version") != release_package.get("version"):
         errors.append("OMP package version must match the release package version")
     if not isinstance(omp, dict) or not isinstance(omp.get("description"), str) or not omp["description"].strip():

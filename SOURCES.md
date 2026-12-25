@@ -1,6 +1,6 @@
 # Source provenance — Prompt Rivet v1.0
 
-Checked: **2026-12-12** for GPT-6.3 Astra; **2026-11-29** for GPT-6.1 Terra, GPT-6 Cyber, and Gemini 3.5 Flash-Lite; **2026-11-18** for GPT-6.2 Astra and Sol. Earlier dated checks below cover the other models listed there. Sources were inspected without model calls; recommendations are not a measured quality or performance claim.
+Checked: **2026-12-25** for Claude Opus 5.6 and Sonnet 5.6; **2026-12-12** for GPT-6.3 Astra; **2026-11-29** for GPT-6.1 Terra, GPT-6 Cyber, and Gemini 3.5 Flash-Lite; **2026-11-18** for GPT-6.2 Astra and Sol. Earlier dated checks below cover the other models listed there. Sources were inspected without model calls; recommendations are not a measured quality or performance claim.
 
 Rule precedence inside profiles:
 
@@ -64,8 +64,12 @@ The registry supports provider-qualified model leaves and documented spelling al
 - Claude Opus 5.5 playbook: https://claude.dev/blog/getting-the-most-out-of-opus-5-5/
 - Claude Code best practices: https://code.claude.com/docs/en/best-practices
 - Claude Opus 4.8: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-4-8
+- Claude Opus 5.6 prompting: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
+- Claude Opus 5.6 model overview, changes and migration: https://platform.claude.com/docs/en/models/opus-5-6/overview, https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6 and https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
 - Claude Sonnet 5: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5
 - Claude Sonnet 5.5: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5
+- Claude Sonnet 5.6 prompting: https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6
+- Claude Sonnet 5.6 model overview, changes and migration: https://platform.claude.com/docs/en/models/sonnet-5-6/overview, https://platform.claude.com/docs/en/models/sonnet-5-6/whats-new-sonnet-5-6 and https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide
 
 ## Z.ai / GLM
 - Prompt engineering: https://docs.bigmodel.cn/cn/guide/platform/prompt

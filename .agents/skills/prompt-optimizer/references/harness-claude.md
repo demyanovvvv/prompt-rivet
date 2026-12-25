@@ -9,8 +9,10 @@ Prompt shaping and Claude runtime state are separate.
 - **Fable 5:** use native adaptive thinking/effort; do not request summarized/private reasoning extraction. For long asynchronous agents, progress delivery and fresh-context verifier orchestration are harness concerns when implemented.
 - **Opus 5:** thinking is on by default; lower effort for latency/cost before disabling where possible. Do not use effort as output-length control.
 - **Opus 5.5:** adaptive thinking is always on; use runtime effort for the intelligence/latency/cost tradeoff. Do not disable thinking, force tool use, request hidden reasoning, or rewrite model-bound thinking history. Streaming applications should account for text between tool calls being represented through thinking blocks; configure progress display in the harness rather than adding generic progress prose.
+- **Opus 5.6:** adaptive thinking and effort are runtime controls; calibrate effort on representative tasks. Keep prompt guidance focused on scope, evidence, and the requested deliverable.
 - **Opus 4.8:** enable adaptive thinking explicitly for intelligence-sensitive coding where your API integration requires it; high/xhigh are runtime choices, not prompt phrases.
 - **Sonnet 5:** adaptive thinking is on by default. Remove unsupported/non-default sampling parameters documented for the model; steer style in prompt instead.
+- **Sonnet 5.6:** adaptive thinking is the only thinking mode; effort and max tokens are runtime controls. Check migration requirements before changing transport or preserved history behavior.
 
 Sources:
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
@@ -19,3 +21,9 @@ https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompti
 https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5-2
 https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2
 https://platform.claude.com/docs/en/build-with-claude/preserved-thinking/change-tools-or-instructions
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-opus-5-6
+https://platform.claude.com/docs/en/models/opus-5-6/overview
+https://platform.claude.com/docs/en/models/opus-5-6/migration-guide
+https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6
+https://platform.claude.com/docs/en/models/sonnet-5-6/overview
+https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide

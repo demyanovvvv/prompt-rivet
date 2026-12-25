@@ -150,6 +150,13 @@
       ]
     },
     {
+      "id": "claude-opus-5.6",
+      "aliases": [
+        "claude-opus-5.6",
+        "claude-opus-5-6"
+      ]
+    },
+    {
       "id": "claude-opus-5.5",
       "aliases": [
         "claude-opus-5.5",
@@ -173,6 +180,13 @@
       "id": "claude-sonnet-5",
       "aliases": [
         "claude-sonnet-5"
+      ]
+    },
+    {
+      "id": "claude-sonnet-5.6",
+      "aliases": [
+        "claude-sonnet-5.6",
+        "claude-sonnet-5-6"
       ]
     },
     {

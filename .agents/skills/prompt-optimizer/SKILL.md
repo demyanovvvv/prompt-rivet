@@ -55,9 +55,11 @@ Profiles:
 - Claude Fable 5.2 -> `references/claude-fable-5.2.md`
 - Claude Fable 5.1 -> `references/claude-fable-5.1.md`
 - Claude Fable 5 -> `references/claude-fable-5.md`
+- Claude Opus 5.6 -> `references/claude-opus-5.6.md`
 - Claude Opus 5.5 -> `references/claude-opus-5.5.md`
 - Claude Opus 5 -> `references/claude-opus-5.md`
 - Claude Opus 4.8 -> `references/claude-opus-4.8.md`
+- Claude Sonnet 5.6 -> `references/claude-sonnet-5.6.md`
 - Claude Sonnet 5 -> `references/claude-sonnet-5.md`
 - Claude Sonnet 5.5 -> `references/claude-sonnet-5.5.md`
 - Kimi K3 -> `references/kimi-k3.md`

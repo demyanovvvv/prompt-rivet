@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added exact Claude Opus 5.6 and Claude Sonnet 5.6 profiles with official Anthropic prompting guidance, aliases and synchronized adapter routing.
+
 ## 1.0 — 2026-12-15
 
 First release as **Prompt Rivet**, based on Universal Prompt Optimizer v5.22. The new repository starts at v1.0.0; the historical releases remain in the old repository.

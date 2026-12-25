@@ -7,9 +7,7 @@ for the resolved model while preserving intent, constraints, required checks,
 requested output, and approval boundaries without a separate optimizer LLM call.
 The result remains subject to the host's permissions and approval behavior.
 
-The registry in v1.0 includes 41 profiles, including GPT-6.3 Astra. Prompt Rivet
-uses `gpt-6.3-astra` when the host exposes that model ID; it does not switch models
-or change agent runtime or API settings.
+The registry in v1.0 includes 43 profiles, including GPT-6.3 Astra, Claude Opus 5.6 and Claude Sonnet 5.6. Prompt Rivet applies the exact profile when the host exposes its model ID; it does not switch models or change agent runtime or API settings.
 
 ## 1. Install and start
 
@@ -55,7 +53,7 @@ Harness must already be installed; this installer does not download it or run it
 
 ## 2. Send a normal task
 
-Select the model in your host/provider; the optimizer does not switch it. All supported adapters share the [canonical profiles and aliases](.agents/skills/prompt-optimizer/references/model-registry.json), now covering 41 profiles including GPT-6.3 Astra (`gpt-6.3-astra`), GPT-6.2 Astra (`gpt-6.2-astra`), GPT-6.2 Sol (`gpt-6.2-sol`), GPT-6.1 Terra (`gpt-6.1-terra`), access-controlled GPT-6 Cyber (`gpt-6-cyber`), Gemini 3.5 Flash-Lite (`gemini-3.5-flash-lite`), Gemini 4 Hydrogen/Carbon/Neon/Argon, Fable 5.2, GLM-5.3-FlashX, Kimi K3.1 Pro, MiniMax M3.1 Flash and Muse Wonder. GPT-6.3 and GPT-6.2 IDs are exact and separate from the older GPT-6 `astra` and `sol` aliases. Automatic routing uses the exact model ID where observable, including provider-qualified IDs; otherwise name the exact profile when invoking the skill. Unknown variants still follow `skip`/`generic`. Thinking, sampling, cache and tool-history settings remain host-controlled; see each profile's linked developer/harness notes and [source provenance](SOURCES.md).
+Select the model in your host/provider; the optimizer does not switch it. All supported adapters share the [canonical profiles and aliases](.agents/skills/prompt-optimizer/references/model-registry.json), now covering 43 profiles including Claude Opus 5.6 (`claude-opus-5.6` / `claude-opus-5-6`), Claude Sonnet 5.6 (`claude-sonnet-5.6` / `claude-sonnet-5-6`), GPT-6.3 Astra (`gpt-6.3-astra`), GPT-6.2 Astra (`gpt-6.2-astra`), GPT-6.2 Sol (`gpt-6.2-sol`), GPT-6.1 Terra (`gpt-6.1-terra`), access-controlled GPT-6 Cyber (`gpt-6-cyber`), Gemini 3.5 Flash-Lite (`gemini-3.5-flash-lite`), Gemini 4 Hydrogen/Carbon/Neon/Argon, Fable 5.2, GLM-5.3-FlashX, Kimi K3.1 Pro, MiniMax M3.1 Flash and Muse Wonder. GPT-6.3 and GPT-6.2 IDs are exact and separate from the older GPT-6 `astra` and `sol` aliases. Automatic routing uses the exact model ID where observable, including provider-qualified IDs; otherwise name the exact profile when invoking the skill. Unknown variants still follow `skip`/`generic`. Thinking, sampling, cache and tool-history settings remain host-controlled; see each profile's linked developer/harness notes and [source provenance](SOURCES.md).
 
 With automatic integration enabled, write your request normally:
 

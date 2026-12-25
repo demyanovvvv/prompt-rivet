@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "kind": "matrix-baseline",
-  "fingerprint": "76c730c6164225b885929f4da797f19b5a36990e6f29d5d57fc0283ecdd14d50",
+  "fingerprint": "93188749f97e6a2c2a75b837cdc33369970f054e0aadcd01f03f82eeadf95e0c",
   "modes": [
     "OFF",
     "AUTO",
@@ -9,47 +9,47 @@
   ],
   "input": {
     "format": "jsonl",
-    "sha256": "4b1d3f57b9a23a35c3f37b206c41a050247e4ce222f9c382e4e38137c2ffde7c"
+    "sha256": "656e05d3729420c45b432d5bac317eaeaf75b55b903e399df6fabc5eb83da8b9"
   },
-  "providerCalls": 240,
+  "providerCalls": 246,
   "failures": 0,
   "runs": {
     "OFF": {
-      "cases": 80,
-      "measured": 80,
+      "cases": 82,
+      "measured": 82,
       "approvalRequired": 0,
       "failed": 0
     },
     "AUTO": {
-      "cases": 80,
-      "measured": 80,
+      "cases": 82,
+      "measured": 82,
       "approvalRequired": 0,
       "failed": 0
     },
     "PREVIEW": {
-      "cases": 80,
-      "measured": 80,
+      "cases": 82,
+      "measured": 82,
       "approvalRequired": 0,
       "failed": 0
     }
   },
   "quality": {
     "OFF": {
-      "cases": 80,
-      "scored": 80,
-      "passed": 80,
+      "cases": 82,
+      "scored": 82,
+      "passed": 82,
       "passRate": 1.0
     },
     "AUTO": {
-      "cases": 80,
-      "scored": 80,
-      "passed": 80,
+      "cases": 82,
+      "scored": 82,
+      "passed": 82,
       "passRate": 1.0
     },
     "PREVIEW": {
-      "cases": 80,
-      "scored": 80,
-      "passed": 80,
+      "cases": 82,
+      "scored": 82,
+      "passed": 82,
       "passRate": 1.0
     }
   },
@@ -61,8 +61,8 @@
         "outputTokens"
       ],
       "total": {
-        "inputTokens": 80,
-        "outputTokens": 80,
+        "inputTokens": 82,
+        "outputTokens": 82,
         "cost": 0.0
       }
     },
@@ -73,8 +73,8 @@
         "outputTokens"
       ],
       "total": {
-        "inputTokens": 80,
-        "outputTokens": 80,
+        "inputTokens": 82,
+        "outputTokens": 82,
         "cost": 0.0
       }
     },
@@ -85,8 +85,8 @@
         "outputTokens"
       ],
       "total": {
-        "inputTokens": 80,
-        "outputTokens": 80,
+        "inputTokens": 82,
+        "outputTokens": 82,
         "cost": 0.0
       }
     }
@@ -677,6 +677,59 @@
       }
     },
     {
+      "id": "claude-opus56-completion-evidence",
+      "modes": {
+        "OFF": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "4beb8e13ddd640c6d942a236738e463dff5487f509c38e801d89f88f7d8d4aea",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        },
+        "AUTO": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "4beb8e13ddd640c6d942a236738e463dff5487f509c38e801d89f88f7d8d4aea",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        },
+        "PREVIEW": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "4beb8e13ddd640c6d942a236738e463dff5487f509c38e801d89f88f7d8d4aea",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        }
+      }
+    },
+    {
       "id": "claude-review-concrete-threshold",
       "modes": {
         "OFF": {
@@ -774,6 +827,59 @@
           },
           "qualityPassed": true,
           "responseSha256": "c265e15b2ed3a5154173a3dffa58bfee4c17042bc59818e4bafae5404a7d2cf8",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet56-bounded-task",
+      "modes": {
+        "OFF": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "867b51d3819a5b42f843932220b61efdba34e1b2bc6ec91b2f571d19c1f33ca7",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        },
+        "AUTO": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "867b51d3819a5b42f843932220b61efdba34e1b2bc6ec91b2f571d19c1f33ca7",
+          "metrics": {
+            "inputTokens": 1,
+            "outputTokens": 1,
+            "cost": 0.0
+          }
+        },
+        "PREVIEW": {
+          "status": "measured",
+          "quality": {
+            "expected": 5,
+            "matched": 5,
+            "passed": true,
+            "missing": []
+          },
+          "qualityPassed": true,
+          "responseSha256": "867b51d3819a5b42f843932220b61efdba34e1b2bc6ec91b2f571d19c1f33ca7",
           "metrics": {
             "inputTokens": 1,
             "outputTokens": 1,
